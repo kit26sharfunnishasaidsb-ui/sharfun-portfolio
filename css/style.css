@@ -1318,6 +1318,179 @@ a {
     box-shadow: 0 12px 30px rgba(100, 70, 140, 0.12);
 }
 
+/* =================================
+   CERTIFICATES - LAVENDER THEME
+================================= */
+
+.certificates {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 30px 25px 90px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* Heading */
+
+.hero {
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.tag {
+    display: inline-block;
+    background: #EEE8FA;
+    color: #8062B8;
+    padding: 9px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    color: #303052;
+    font-size: 46px;
+    margin: 20px 0 15px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #9273D1;
+}
+
+.hero p {
+    color: #77768B;
+    max-width: 620px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Certificate Cards */
+
+.certificate-card {
+    background: #FFFFFF;
+    border: 1px solid #EAE5F3;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(100,80,140,0.06);
+    transition: all 0.35s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(100,80,140,0.13);
+    border-color: #C8B6E8;
+}
+
+/* Certificate Images */
+
+.image-area {
+    background: #F5F2FA;
+    padding: 20px;
+    height: 290px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+.image-area img:hover {
+    transform: scale(1.03);
+}
+
+/* Details */
+
+.details {
+    padding: 25px;
+}
+
+.provider {
+    color: #9273D1;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+}
+
+.details h2 {
+    color: #303052;
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+.details p {
+    color: #77768B;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Button */
+
+.view-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #303052;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+    background: #9273D1;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+
+footer {
+    background: #303052;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .certificates {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 22px;
+    }
+
+    .hero {
+        padding: 55px 18px 30px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .image-area {
+        height: 240px;
+    }
+
+    .details {
+        padding: 20px;
+    }
+}
+
 
 
 
