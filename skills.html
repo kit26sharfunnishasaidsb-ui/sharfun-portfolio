@@ -1,4 +1,301 @@
- class="active">Skills</a>     <a href="projects.html">Projects</a>     <a href="contact.html">Contact</a>   </nav> </header> <main class="inner-page">   <div class="page-heading">    <span>WHAT I KNOW</span>    <h1>Skills</h1>    <p>Beginner level coding skills — honest, simple, and growing.</p>
-   </div>   <section class="skills-grid">    <div class="skill-card">      <h2>Programming Foundations</h2>      <ul>        <li>C</li>        <li>C++</li>        <li>Java</li>        <li>Python</li>        <li>HTML</li>        <li>CSS</li>        <li>JavaScript</li>       </ul>     </div> <div class="skill-card">       <h2>Creative Skills</h2>      <ul>
 
-<li>Video Editing</li>        <li>Content Creation</li>        <li>Reel Making</li>      </ul>    </div> </section> </main> <footer class="main-footer">  <p>Designed & Created by Sharfun Nisha S.</p> </footer> <script src="js/script.js"></script> </body> </html> ``` இதை முழுக்க paste பண்ணி **Commit changes** பண்ணிடு சொல்லுங்க.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skills | Sharfun Nisha</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #faf8ff;
+            color: #25213b;
+        }
+
+        .skills-page {
+            min-height: 100vh;
+            padding: 30px 8%;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            padding: 15px 0;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+            color: #7653a6;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #39334d;
+            margin-left: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover,
+        .navbar a.active {
+            color: #9566c9;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 75px 10px 45px;
+            animation: fadeUp 1s ease;
+        }
+
+        .tag {
+            color: #a17acb;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .intro h1 {
+            font-size: clamp(42px, 7vw, 65px);
+            margin: 15px 0;
+            color: #302448;
+        }
+
+        .intro h1 span {
+            color: #a27bc9;
+        }
+
+        .intro p {
+            color: #777184;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 40px 0 25px;
+            font-size: 27px;
+            color: #49365f;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 25px;
+            border: 1px solid #eee5f7;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(90, 65, 120, 0.07);
+            transition: 0.3s ease;
+            animation: fadeUp 0.8s ease both;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(130, 90, 170, 0.15);
+        }
+
+        .skill-card h3 {
+            color: #7653a6;
+            font-size: 19px;
+            margin-top: 0;
+        }
+
+        .skill-card p {
+            color: #777184;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .level {
+            display: inline-block;
+            background: #f1e9fa;
+            color: #8056a8;
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .creative {
+            max-width: 950px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .creative-card {
+            background: linear-gradient(135deg, #f2eafb, #fff);
+            padding: 25px;
+            border-radius: 16px;
+            text-align: center;
+            color: #594273;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .creative-card:hover {
+            transform: scale(1.04);
+        }
+
+        footer {
+            text-align: center;
+            padding: 45px 10px 20px;
+            color: #8a8294;
+            font-size: 13px;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .skills-page {
+                padding: 20px 5%;
+            }
+
+            .navbar {
+                justify-content: center;
+            }
+
+            .navbar a {
+                margin: 5px 8px;
+            }
+
+            .intro {
+                padding-top: 55px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="skills-page">
+
+    <nav class="navbar">
+        <div class="logo">SN.</div>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html" class="active">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="intro">
+        <div class="tag">WHAT I KNOW</div>
+
+        <h1>My <span>Skills.</span></h1>
+
+        <p>
+            Every expert starts somewhere.
+            I'm learning, exploring and building my
+            programming journey one step at a time.
+        </p>
+    </section>
+
+    <h2 class="section-title">Programming Foundations</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>C</h3>
+            <p>Learning programming fundamentals and logical thinking.</p>
+            <span class="level">Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>C++</h3>
+            <p>Exploring object-oriented programming and basic concepts.</p>
+            <span class="level">Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>Java</h3>
+            <p>Understanding Java syntax and basic programming concepts.</p>
+            <span class="level">Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Practising Python basics and problem-solving.</p>
+            <span class="level">Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Learning to create and structure web pages.</p>
+            <span class="level">Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Exploring webpage styling, layouts and animations.</p>
+            <span class="level">Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Learning interactive webpage development.</p>
+            <span class="level">Beginner</span>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">Creative Skills</h2>
+
+    <div class="creative">
+
+        <div class="creative-card">
+            Video Editing
+        </div>
+
+        <div class="creative-card">
+            Content Creation
+        </div>
+
+        <div class="creative-card">
+            Reel Making
+        </div>
+
+    </div>
+
+    <footer>
+        Designed & Created by Sharfun Nisha S.
+        <br><br>
+        © 2026 | All Rights Reserved.
+    </footer>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
