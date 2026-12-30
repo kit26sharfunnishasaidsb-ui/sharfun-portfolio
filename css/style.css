@@ -1050,4 +1050,133 @@ a {
     font-size: 20px;
   }
 }
+/* =========================
+   PROJECTS PAGE DESIGN
+========================= */
 
+.project-page-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e9e0f5;
+  border-radius: 22px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 25px rgba(91, 55, 130, 0.06);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(91, 55, 130, 0.13);
+}
+
+.project-cover {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  background: #eee5fa;
+}
+
+.project-cover.medi {
+  background: #e9e3fa;
+}
+
+.project-cover.resq {
+  background: #e1eff8;
+}
+
+.project-cover.sakhi {
+  background: #e4f1e8;
+}
+
+.project-cover.think {
+  background: #f9e8ef;
+}
+
+.project-cover.opportunity {
+  background: #f8efd9;
+}
+
+.project-card-content {
+  padding: 25px;
+}
+
+.project-card-content h2 {
+  color: #49316c;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.project-card-content p {
+  color: #716b7b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.project-tech span {
+  background: #f1eafa;
+  color: #68469a;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.project-button {
+  display: inline-block;
+  text-decoration: none;
+  background: #7651a6;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.project-button:hover {
+  background: #49316c;
+  transform: translateY(-2px);
+}
+
+.project-cta {
+  text-align: center;
+  background: #f3edfb;
+  border-radius: 20px;
+  padding: 35px 20px;
+  margin: 40px 0;
+}
+
+.project-cta h2 {
+  color: #49316c;
+  margin-bottom: 10px;
+}
+
+.project-cta p {
+  color: #716b7b;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 700px) {
+  .project-page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-content {
+    padding: 20px;
+  }
+}
