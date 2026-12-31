@@ -1651,73 +1651,65 @@ footer {
 
 
 
+/* =================================
+   DASHBOARD TYPOGRAPHY FIX
+================================= */
 
-
-
-
-
-/* =====================================
-   DASHBOARD FONT SIZE IMPROVEMENT
-===================================== */
-
-/* Main card headings */
-.dashboard > article h2 {
-    font-size: 24px !important;
+/* Main headings */
+.dashboard h2 {
+    font-size: 26px !important;
     line-height: 1.4 !important;
     font-weight: 700 !important;
 }
 
 /* Sub headings */
-.dashboard > article h3 {
-    font-size: 18px !important;
+.dashboard h3 {
+    font-size: 19px !important;
     line-height: 1.5 !important;
+    font-weight: 600 !important;
 }
 
-/* General paragraph text */
-.dashboard > article p {
-    font-size: 15px !important;
-    line-height: 1.7 !important;
-}
-
-/* Project names */
-.dashboard .project-grid h3 {
+/* All descriptions and paragraphs */
+.dashboard p {
     font-size: 16px !important;
+    line-height: 1.8 !important;
+}
+
+/* Project titles */
+.dashboard .project-grid h3 {
+    font-size: 17px !important;
 }
 
 /* Project descriptions */
 .dashboard .project-grid p {
-    font-size: 14px !important;
-    line-height: 1.6 !important;
-}
-
-/* Buttons and navigation links */
-.dashboard a {
-    font-size: 14px !important;
-}
-
-/* Skill and certificate tags */
-.dashboard .skills-preview span,
-.dashboard .certificates-preview span {
-    font-size: 13px !important;
-    line-height: 1.5 !important;
-}
-
-/* Better spacing between text */
-.dashboard > article {
     font-size: 15px !important;
 }
 
-/* Mobile font adjustment */
+/* Links and buttons */
+.dashboard a {
+    font-size: 15px !important;
+}
+
+/* Skills and certificate labels */
+.dashboard span {
+    font-size: 14px !important;
+}
+
+/* Mobile */
 @media (max-width: 700px) {
-    .dashboard > article h2 {
-        font-size: 22px !important;
+    .dashboard h2 {
+        font-size: 23px !important;
     }
 
-    .dashboard > article h3 {
-        font-size: 17px !important;
+    .dashboard h3 {
+        font-size: 18px !important;
     }
 
-    .dashboard > article p {
-        font-size: 14px !important;
+    .dashboard p,
+    .dashboard a {
+        font-size: 15px !important;
     }
 }
+
+
+
