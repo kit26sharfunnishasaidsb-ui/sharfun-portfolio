@@ -1648,3 +1648,76 @@ footer {
 
 
 
+
+
+
+
+
+
+
+
+/* =====================================
+   DASHBOARD FONT SIZE IMPROVEMENT
+===================================== */
+
+/* Main card headings */
+.dashboard > article h2 {
+    font-size: 24px !important;
+    line-height: 1.4 !important;
+    font-weight: 700 !important;
+}
+
+/* Sub headings */
+.dashboard > article h3 {
+    font-size: 18px !important;
+    line-height: 1.5 !important;
+}
+
+/* General paragraph text */
+.dashboard > article p {
+    font-size: 15px !important;
+    line-height: 1.7 !important;
+}
+
+/* Project names */
+.dashboard .project-grid h3 {
+    font-size: 16px !important;
+}
+
+/* Project descriptions */
+.dashboard .project-grid p {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+}
+
+/* Buttons and navigation links */
+.dashboard a {
+    font-size: 14px !important;
+}
+
+/* Skill and certificate tags */
+.dashboard .skills-preview span,
+.dashboard .certificates-preview span {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+
+/* Better spacing between text */
+.dashboard > article {
+    font-size: 15px !important;
+}
+
+/* Mobile font adjustment */
+@media (max-width: 700px) {
+    .dashboard > article h2 {
+        font-size: 22px !important;
+    }
+
+    .dashboard > article h3 {
+        font-size: 17px !important;
+    }
+
+    .dashboard > article p {
+        font-size: 14px !important;
+    }
+}
