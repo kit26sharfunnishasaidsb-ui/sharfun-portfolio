@@ -1580,3 +1580,71 @@ footer {
 
 
 
+
+/* =====================================
+   FINAL HOMEPAGE DASHBOARD RATIO FIX
+===================================== */
+
+.dashboard {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+    padding: 25px 3% 35px !important;
+    align-items: stretch !important;
+}
+
+/* ABOUT FULL WIDTH */
+
+.dashboard > .about-preview {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+}
+
+/* THREE EQUAL CARDS */
+
+.dashboard > .projects-preview,
+.dashboard > .skills-preview,
+.dashboard > .certificates-preview {
+    grid-column: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+}
+
+/* PROJECTS INSIDE CARD */
+
+.dashboard .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+    .dashboard {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .dashboard > .about-preview {
+        grid-column: 1 / -1 !important;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .dashboard {
+        grid-template-columns: 1fr !important;
+        padding: 20px 5% !important;
+    }
+
+    .dashboard > .about-preview {
+        grid-column: 1 !important;
+    }
+
+    .dashboard .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+
+
